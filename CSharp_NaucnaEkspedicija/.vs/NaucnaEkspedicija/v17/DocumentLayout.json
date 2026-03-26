@@ -1,0 +1,181 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationiti\\services\\uzorakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|solutionrelative:applicationiti\\services\\uzorakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationmn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|solutionrelative:applicationmn\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationmn\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|solutionrelative:applicationmn\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationmn\\services\\statistikaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|solutionrelative:applicationmn\\services\\statistikaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationmn\\services\\budzetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{05DB880E-11DA-411E-B002-9BF2039E4AB6}|ApplicationMN\\ApplicationMN.csproj|solutionrelative:applicationmn\\services\\budzetservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationiti\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|solutionrelative:applicationiti\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationiti\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|solutionrelative:applicationiti\\databaseconnection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationiti\\services\\trosakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|solutionrelative:applicationiti\\services\\trosakservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationiti\\services\\merenjeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|solutionrelative:applicationiti\\services\\merenjeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|c:\\users\\asus\\desktop\\prp_naucnaekspedicija\\csharp_naucnaekspedicija\\applicationiti\\services\\angazovanjeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{501C16FE-FD65-4FDB-875F-E72F6A2A8774}|ApplicationITI\\ApplicationITI.csproj|solutionrelative:applicationiti\\services\\angazovanjeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AngazovanjeService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\AngazovanjeService.cs",
+              "RelativeDocumentMoniker": "ApplicationITI\\Services\\AngazovanjeService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\AngazovanjeService.cs",
+              "RelativeToolTip": "ApplicationITI\\Services\\AngazovanjeService.cs",
+              "ViewState": "AQIAAD8AAAAAAAAAAAD4v1cAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T19:50:21.244Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "BudzetService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\Services\\BudzetService.cs",
+              "RelativeDocumentMoniker": "ApplicationMN\\Services\\BudzetService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\Services\\BudzetService.cs",
+              "RelativeToolTip": "ApplicationMN\\Services\\BudzetService.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAADgAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:45:36.663Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StatistikaService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\Services\\StatistikaService.cs",
+              "RelativeDocumentMoniker": "ApplicationMN\\Services\\StatistikaService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\Services\\StatistikaService.cs",
+              "RelativeToolTip": "ApplicationMN\\Services\\StatistikaService.cs",
+              "ViewState": "AQIAAAsBAAAAAAAAAAAIwBMBAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:45:28.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrosakService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\TrosakService.cs",
+              "RelativeDocumentMoniker": "ApplicationITI\\Services\\TrosakService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\TrosakService.cs",
+              "RelativeToolTip": "ApplicationITI\\Services\\TrosakService.cs",
+              "ViewState": "AQIAAGgAAAAAAAAAAAAMwFoAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:45:04.399Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MerenjeService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\MerenjeService.cs",
+              "RelativeDocumentMoniker": "ApplicationITI\\Services\\MerenjeService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\MerenjeService.cs",
+              "RelativeToolTip": "ApplicationITI\\Services\\MerenjeService.cs",
+              "ViewState": "AQIAAD0AAAAAAAAAAAAQwEMAAABEAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:44:55.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UzorakService.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\UzorakService.cs",
+              "RelativeDocumentMoniker": "ApplicationITI\\Services\\UzorakService.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Services\\UzorakService.cs",
+              "RelativeToolTip": "ApplicationITI\\Services\\UzorakService.cs",
+              "ViewState": "AQIAAIQAAAAAAAAAAAAYwHQAAAA7AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:44:41.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "ApplicationMN\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\DatabaseConnection.cs",
+              "RelativeToolTip": "ApplicationMN\\DatabaseConnection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABUAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:24:29.789Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DatabaseConnection.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\DatabaseConnection.cs",
+              "RelativeDocumentMoniker": "ApplicationITI\\DatabaseConnection.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\DatabaseConnection.cs",
+              "RelativeToolTip": "ApplicationITI\\DatabaseConnection.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAACQAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:24:08.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\Program.cs",
+              "RelativeDocumentMoniker": "ApplicationMN\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationMN\\Program.cs",
+              "RelativeToolTip": "ApplicationMN\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAA/AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:22:24.245Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Program.cs",
+              "RelativeDocumentMoniker": "ApplicationITI\\Program.cs",
+              "ToolTip": "C:\\Users\\Asus\\Desktop\\PRP_NaucnaEkspedicija\\CSharp_NaucnaEkspedicija\\ApplicationITI\\Program.cs",
+              "RelativeToolTip": "ApplicationITI\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAA+AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-15T17:21:48.781Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
