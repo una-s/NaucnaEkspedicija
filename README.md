@@ -1,60 +1,46 @@
-# Scientific Expedition
+# Naucna Ekspedicija
 
-A software solution for managing scientific research projects, built on a layered SQL Server architecture with two C# console applications designed for different user roles.
+Softversko rešenje za upravljanje istraživačkim projektima, izgrađeno na slojevitoj SQL Server arhitekturi sa dve C# konzolne aplikacije namenjene različitim korisničkim ulogama.
 
-**Tech Stack:** C# · .NET Core · SQL Server (T-SQL) · SQL Server Management Studio (SSMS) · JSON
-
----
-
-## Architecture
-
-The database is organized into four schemas to provide a clear separation of responsibilities:
-
-| Schema    | Purpose                                                                   |
-| --------- | ------------------------------------------------------------------------- |
-| `impl`    | Tables and core implementation logic. Direct user access is restricted.   |
-| `spec`    | Business logic, views, and encrypted database functions.                  |
-| `api_iti` | API layer for field operators, returning data in JSON format.             |
-| `api_mn`  | API layer for ministry analysts, providing statistics and budget reports. |
-
-Computed attributes (`UkupanTrosak`, `UkupanBrojUzoraka`) are maintained automatically using database triggers. Business rules enforce budget constraints, chronological consistency of dates, and ensure that sample collection can only be performed by team members with the *Scientist* title.
+**Stek:** C# · .NET Core · SQL Server (T-SQL) · SSMS · JSON
 
 ---
 
-## Getting Started
+## Arhitektura
 
-### 1. Database Setup
+Baza je organizovana kroz tri šeme radi jasne podele odgovornosti:
 
-Execute the SQL scripts in SQL Server Management Studio (SSMS) in the following order:
+| Šema      | Uloga                                                             |
+| --------- | ----------------------------------------------------------------- |
+| `impl`    | Tabele i primarna logika — zabranjen direktan pristup korisnicima |
+| `spec`    | Poslovna logika, pogledi i enkriptovane funkcije                  |
+| `api_iti` | Interfejs za terenske operativce (JSON izlaz)                     |
+| `api_mn`  | Interfejs za analitičare ministarstva (statistika i budžet)       |
 
-```text
-11_KreiranjeBaze
-→ 13_KreiranjeTabela
-→ 16_Impl_Pomocne_Procedure
-→ 17_Funkcije_Procedure_Spec
-→ 19_Trigeri_Impl
-→ 21_Pogledi_Spec
-→ 23_Sigurnost_Role
-→ 25_API_ITI_Operativa
-→ 27_API_MN_Analitika
-→ 15_UnosDemoPodataka
-→ 31_testovi_fz
-→ 33_testovi_nfz
-```
+Proračunati atributi (`UkupanTrosak`, `UkupanBrojUzoraka`) održavaju se automatski kroz trigere. Poslovna pravila obuhvataju kontrolu budžeta, hronološki integritet datuma i ograničenje prikupljanja uzoraka isključivo na članove sa titulom *Naučnik*.
 
-### 2. Configure the Connection String
+---
 
-Update the application's configuration file with your SQL Server connection string:
+## Pokretanje
+
+**1. Baza podataka** — pokrenuti SQL skripte u SSMS-u sledećim redosledom:
 
 ```text
-Server=YOUR_SERVER_NAME;Database=NaucnaEkspedicija;Trusted_Connection=True;
+11_KreiranjeBaze → 13_KreiranjeTabela → 16_Impl_Pomocne_Procedure
+→ 17_Funkcije_Procedure_Spec → 19_Trigeri_Impl → 21_Pogledi_Spec
+→ 23_Sigurnost_Role → 25_API_ITI_Operativa → 27_API_MN_Analitika
+→ 15_UnosDemoPodataka → 31_testovi_fz → 33_testovi_nfz
 ```
 
-> The `Server` value depends on your local SQL Server installation (e.g. `localhost`, `.\SQLEXPRESS`, or `(localdb)\MSSQLLocalDB`).
+**2. Connection string** — podesiti u konfiguracionom fajlu aplikacije:
 
-### 3. Run the Application
+```text
+Server=ime_servera;Database=NaucnaEkspedicija;Trusted_Connection=True;
+```
 
-Start either the `ITI` or `MN` project from Visual Studio, or run the application from the command line:
+> Vrednost `Server` zavisi od lokalne SQL Server instalacije (npr. `localhost`, `.\SQLEXPRESS`, `(localdb)\MSSQLLocalDB`).
+
+**3. Aplikacije** — pokrenuti `ITI` ili `MN` projekat iz Visual Studio-a, ili:
 
 ```bash
 dotnet run
